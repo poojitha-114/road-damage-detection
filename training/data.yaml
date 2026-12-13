@@ -1,0 +1,14 @@
+# YOLOv8 Dataset Configuration Template (RDD2022 4-Class Road Damage)
+# Update `path` to point to your local or Colab dataset root directory.
+
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: longitudinal_crack
+  1: transverse_crack
+  2: alligator_crack
+  3: pothole
